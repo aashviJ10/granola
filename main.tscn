@@ -1,0 +1,217 @@
+[gd_scene format=3 uid="uid://bx17xmtktttjx"]
+
+[ext_resource type="Script" uid="uid://cfnoorfg0g47" path="res://ball.gd" id="1_0xm2m"]
+[ext_resource type="Texture2D" uid="uid://sy6ni1p8sbpe" path="res://icon.svg" id="2_h2yge"]
+[ext_resource type="Script" uid="uid://btdyf5vynk14l" path="res://paddle.gd" id="3_h2yge"]
+[ext_resource type="PackedScene" uid="uid://c5a4sfclutbr3" path="res://brick.tscn" id="3_lquwl"]
+[ext_resource type="Texture2D" uid="uid://bo57epdfer6w7" path="res://paddle.png" id="4_1bvp3"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_vhhfk"]
+radius = 4.98
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vhhfk"]
+size = Vector2(1152, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0xm2m"]
+size = Vector2(20, 648)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yhxxq"]
+size = Vector2(0.36, 20)
+
+[node name="Node2D" type="Node2D" unique_id=809314460]
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=1250893886]
+z_index = 1
+position = Vector2(576, 324)
+script = ExtResource("1_0xm2m")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=658560575]
+position = Vector2(-77, 91)
+shape = SubResource("CircleShape2D_vhhfk")
+
+[node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D" unique_id=1692309194]
+scale = Vector2(0.5, 0.5)
+
+[node name="Icon" type="Sprite2D" parent="CharacterBody2D" unique_id=945698848]
+position = Vector2(-148.5, 13.5)
+scale = Vector2(0.4921875, 0.4453125)
+texture = ExtResource("2_h2yge")
+
+[node name="topwall" type="StaticBody2D" parent="." unique_id=1430543863]
+position = Vector2(576, 10)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="topwall" unique_id=491610321]
+shape = SubResource("RectangleShape2D_vhhfk")
+
+[node name="bottomwall" type="StaticBody2D" parent="." unique_id=1201197495]
+position = Vector2(576, 638)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="bottomwall" unique_id=196898511]
+shape = SubResource("RectangleShape2D_vhhfk")
+
+[node name="leftwall" type="StaticBody2D" parent="." unique_id=1493817640]
+position = Vector2(10, 324)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="leftwall" unique_id=499518074]
+position = Vector2(10, 30)
+shape = SubResource("RectangleShape2D_0xm2m")
+
+[node name="rightwall" type="StaticBody2D" parent="." unique_id=1342342355]
+position = Vector2(1142, 324)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="rightwall" unique_id=1707958601]
+position = Vector2(10, 30)
+shape = SubResource("RectangleShape2D_0xm2m")
+
+[node name="paddle" type="CharacterBody2D" parent="." unique_id=1892190430]
+position = Vector2(576, 580)
+script = ExtResource("3_h2yge")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="paddle" unique_id=1923736800]
+shape = SubResource("RectangleShape2D_yhxxq")
+
+[node name="Sprite2D" type="Sprite2D" parent="paddle" unique_id=427687748]
+scale = Vector2(0.04, 1)
+
+[node name="Paddle" type="Sprite2D" parent="paddle" unique_id=1186865004]
+position = Vector2(4, 1)
+texture = ExtResource("4_1bvp3")
+
+[node name="Brick" parent="." unique_id=1322809860 instance=ExtResource("3_lquwl")]
+position = Vector2(114.22, 66)
+
+[node name="Brick2" parent="." unique_id=79787978 instance=ExtResource("3_lquwl")]
+position = Vector2(206.22, 66)
+
+[node name="Brick3" parent="." unique_id=206707870 instance=ExtResource("3_lquwl")]
+position = Vector2(298.22, 66)
+
+[node name="Brick4" parent="." unique_id=1654744768 instance=ExtResource("3_lquwl")]
+position = Vector2(390.22, 66)
+
+[node name="Brick5" parent="." unique_id=551756066 instance=ExtResource("3_lquwl")]
+position = Vector2(482.22, 66)
+
+[node name="Brick6" parent="." unique_id=258401135 instance=ExtResource("3_lquwl")]
+position = Vector2(574.22, 66)
+
+[node name="Brick7" parent="." unique_id=1039633910 instance=ExtResource("3_lquwl")]
+position = Vector2(666.22, 66)
+
+[node name="Brick8" parent="." unique_id=1173482402 instance=ExtResource("3_lquwl")]
+position = Vector2(758.22, 66)
+
+[node name="Brick9" parent="." unique_id=1902144779 instance=ExtResource("3_lquwl")]
+position = Vector2(850.22, 66)
+
+[node name="Brick10" parent="." unique_id=1649809077 instance=ExtResource("3_lquwl")]
+position = Vector2(942.22, 66)
+
+[node name="Brick11" parent="." unique_id=1260617956 instance=ExtResource("3_lquwl")]
+position = Vector2(1034.22, 66)
+
+[node name="Brick12" parent="." unique_id=1798540716 instance=ExtResource("3_lquwl")]
+position = Vector2(115, 108)
+
+[node name="Brick13" parent="." unique_id=1612492564 instance=ExtResource("3_lquwl")]
+position = Vector2(206.22, 108)
+
+[node name="Brick14" parent="." unique_id=1567948453 instance=ExtResource("3_lquwl")]
+position = Vector2(298.22, 108)
+
+[node name="Brick15" parent="." unique_id=1038034707 instance=ExtResource("3_lquwl")]
+position = Vector2(390.22, 108)
+
+[node name="Brick16" parent="." unique_id=145043451 instance=ExtResource("3_lquwl")]
+position = Vector2(482.22, 108)
+
+[node name="Brick17" parent="." unique_id=170184911 instance=ExtResource("3_lquwl")]
+position = Vector2(574.22, 108)
+
+[node name="Brick18" parent="." unique_id=579496686 instance=ExtResource("3_lquwl")]
+position = Vector2(666.22, 108)
+
+[node name="Brick19" parent="." unique_id=1884457280 instance=ExtResource("3_lquwl")]
+position = Vector2(758.22, 108)
+
+[node name="Brick20" parent="." unique_id=1459976747 instance=ExtResource("3_lquwl")]
+position = Vector2(850.22, 108)
+
+[node name="Brick21" parent="." unique_id=1952721428 instance=ExtResource("3_lquwl")]
+position = Vector2(942.22, 108)
+
+[node name="Brick22" parent="." unique_id=134263590 instance=ExtResource("3_lquwl")]
+position = Vector2(1034.22, 108)
+
+[node name="Brick23" parent="." unique_id=313472495 instance=ExtResource("3_lquwl")]
+position = Vector2(114.22, 150)
+
+[node name="Brick24" parent="." unique_id=1692495044 instance=ExtResource("3_lquwl")]
+position = Vector2(206.22, 150)
+
+[node name="Brick25" parent="." unique_id=407659927 instance=ExtResource("3_lquwl")]
+position = Vector2(298.22, 150)
+
+[node name="Brick26" parent="." unique_id=1533940305 instance=ExtResource("3_lquwl")]
+position = Vector2(390.22, 150)
+
+[node name="Brick27" parent="." unique_id=371737916 instance=ExtResource("3_lquwl")]
+position = Vector2(482.22, 150)
+
+[node name="Brick28" parent="." unique_id=1870391428 instance=ExtResource("3_lquwl")]
+position = Vector2(574.22, 150)
+
+[node name="Brick29" parent="." unique_id=590334851 instance=ExtResource("3_lquwl")]
+position = Vector2(666.22, 150)
+
+[node name="Brick30" parent="." unique_id=962309573 instance=ExtResource("3_lquwl")]
+position = Vector2(758.22, 150)
+
+[node name="Brick31" parent="." unique_id=1290228660 instance=ExtResource("3_lquwl")]
+position = Vector2(850.22, 150)
+
+[node name="Brick32" parent="." unique_id=1705196910 instance=ExtResource("3_lquwl")]
+position = Vector2(942.22, 150)
+
+[node name="Brick33" parent="." unique_id=325180922 instance=ExtResource("3_lquwl")]
+position = Vector2(1034.22, 150)
+
+[node name="ScoreLabel" type="Label" parent="." unique_id=1007180086]
+offset_left = 30.0
+offset_top = 20.0
+offset_right = 127.0
+offset_bottom = 54.0
+theme_override_font_sizes/font_size = 24
+text = "Score : 0"
+
+[node name="BackgroundLayer" type="CanvasLayer" parent="." unique_id=1453109263]
+unique_name_in_owner = true
+layer = -1
+
+[node name="ColorRect" type="ColorRect" parent="BackgroundLayer" unique_id=180068908 groups=["background"]]
+z_index = 100
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.06764034, 0, 0.5984027, 1)
+
+[node name="VictoryLabel" type="Label" parent="." unique_id=318574729]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 430.0
+offset_top = 200.0
+offset_right = 748.0
+offset_bottom = 288.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 64
+text = "YOU WIN!!"
+horizontal_alignment = 1
+vertical_alignment = 1

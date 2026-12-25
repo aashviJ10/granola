@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://c5a4sfclutbr3"]
+
+[ext_resource type="Texture2D" uid="uid://ckojoc0bgfocm" path="res://rectanglered.png" id="1_awxk8"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vhhfk"]
+size = Vector2(80, 30)
+
+[node name="Brick" type="Node2D" unique_id=1322809860]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=2025571955 groups=["bricks"]]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1483436947]
+shape = SubResource("RectangleShape2D_vhhfk")
+
+[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D" unique_id=321186814]
+
+[node name="Rectanglered" type="Sprite2D" parent="StaticBody2D" unique_id=694900176]
+scale = Vector2(0.248, 0.305)
+texture = ExtResource("1_awxk8")
