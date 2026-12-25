@@ -1,2 +1,4 @@
 # granola
-A granola style game built using Godot 4.
+A breakout style game built using Godot 4.
+
+## 
